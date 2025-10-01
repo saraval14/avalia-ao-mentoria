@@ -1,0 +1,37 @@
+import java.util.Scanner;
+public classe questão01_Sarah{
+     publie static void main (String [] orgs){
+       Scanner dteclado = new Scanner ( System.in);
+       Double nota1, nota2, nota3, nota4, nota6, nota7, nota8;
+       System.out.println("digite nota1");
+       nota1 = dteclado.nextDouble();
+       System.out.println("digite nota2");
+       nota2 = dteclado.nextDouble();
+       System.out.println("digite nota3");
+       nota3 = dteclado.nextDouble();
+       System.out.println("digite nota4");
+       nota4 = dteclado.nextDouble();
+       System.out.println("digite nota5");
+       nota5 = dteclado.nextDouble();
+       System.out.println("digite nota6");
+       nota6 = dteclado.nextDouble();
+       System.out.println("digite nota7");
+       nota7 = dteclado.nextDouble();
+       System.out.println("digite nota8");
+       nota8 = dteclado.nextDouble();
+       B1 = (nota1 + nota2)/2;
+       B2 = (nota3 + nota4)/2;
+       B3 = (nota5 + nota6)/2;
+       B4 = (nota7 + nota8)/2;
+       S1 = (B1 + B2)/2;
+       S2 = (B3 + B4)/2;
+       NF = (S1 + S2)/2;
+       System.out.println("bimestre1: " + B1);
+       System.out.println("bimestre2: " + B2);
+       System.out.println("semestre1: " + S1);
+       System.out.println("bimestre3: " + B3);
+       System.out.println("bimestre4: " + B4);
+       System.out.println("semestre2: " + S2);
+       System.out.println("nota final:" + NF);
+   }
+   }

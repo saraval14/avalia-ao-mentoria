@@ -1,0 +1,17 @@
+import java.util.Scanner;
+public class questao02_Sarah{
+     public static void main (String [] args){
+       Scanner dteclado = new Scanner ( System.in);
+       Double celsius, fahrenheit, kelvin ;
+       
+       System.out.println("digite a temperatura");
+       celsius = dteclado.nextDouble();
+       
+       fahrenheit = (celsius * 9/5) + 32;
+       kelvin = celsius + 273.15; 
+      
+       System.out.println("temperatura em Celsius: " + celsius);
+       System.out.println("temperatura em fahrenheit: " + fahrenheit);
+       System.out.println("temperatura em kelvin: " + kelvin);
+   }
+   }
